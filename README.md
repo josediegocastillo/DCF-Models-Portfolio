@@ -4,8 +4,8 @@
 
 Built a 10-year DCF of NVIDIA from scratch using SEC XBRL data (10-K, 10-Q), with a stub period and mid-year discounting, a WACC from CAPM (three beta methods), and Gordon-growth and exit-multiple terminal values. Added a revenue build tied to hyperscaler capex and a five-scenario probability-weighted valuation that models the export and legal risk. Result: $239 weighted value against a $138 market price; a reverse DCF shows the market prices in about 29% FY28 growth against 71.5% consensus.
 
-- [nvidia/NVIDIA DCF.xlsx](<nvidia/NVIDIA DCF.xlsx>): the model. Start on the Conclusion and Improvements sheets.
-- [nvidia/CONCLUSION.md](nvidia/CONCLUSION.md): the verdict, scenario values, multiples and limits.
+- [nvidia/NVIDIA DCF.xlsx](<nvidia/NVIDIA DCF.xlsx>): the model, Start on the Conclusion and Improvements sheets.
+- [nvidia/CONCLUSION.md](nvidia/CONCLUSION.md): the conclusion, scenario values, multiples and limits.
 
 Sheets: Conclusion, Improvements (what each refinement changed and why), Inputs (every input with its source), Historicals (FY2023 to 9M FY2027 from SEC filings), Model (10-year forecast with bear, base and bull cases), Revenue Build (big-tech AI capex times Nvidia's share), WACC, DCF (stub period, mid-year discounting, terminal value, equity bridge, WACC x g sensitivity table, exit-multiple cross-check), Scenarios (five full DCFs and the probability-weighted value).
 
